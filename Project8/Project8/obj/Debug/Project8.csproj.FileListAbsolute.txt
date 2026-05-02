@@ -1,0 +1,11 @@
+H:\Test\Project8\Project8\bin\Debug\Project8.exe.config
+H:\Test\Project8\Project8\bin\Debug\Project8.exe
+H:\Test\Project8\Project8\bin\Debug\Project8.pdb
+H:\Test\Project8\Project8\obj\Debug\Project8.csproj.AssemblyReference.cache
+H:\Test\Project8\Project8\obj\Debug\Project8.Form1.resources
+H:\Test\Project8\Project8\obj\Debug\Project8.Properties.Resources.resources
+H:\Test\Project8\Project8\obj\Debug\Project8.csproj.GenerateResource.cache
+H:\Test\Project8\Project8\obj\Debug\Project8.csproj.CoreCompileInputs.cache
+H:\Test\Project8\Project8\obj\Debug\Project8.exe
+H:\Test\Project8\Project8\obj\Debug\Project8.pdb
+H:\Test\Project8\Project8\obj\Debug\Project8.exe.config

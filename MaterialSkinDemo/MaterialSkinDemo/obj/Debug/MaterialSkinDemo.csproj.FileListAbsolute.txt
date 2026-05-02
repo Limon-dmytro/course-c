@@ -1,0 +1,13 @@
+H:\Test\MaterialSkinDemo\MaterialSkinDemo\bin\Debug\MaterialSkinDemo.exe.config
+H:\Test\MaterialSkinDemo\MaterialSkinDemo\bin\Debug\MaterialSkinDemo.exe
+H:\Test\MaterialSkinDemo\MaterialSkinDemo\bin\Debug\MaterialSkinDemo.pdb
+H:\Test\MaterialSkinDemo\MaterialSkinDemo\bin\Debug\MaterialSkin.dll
+H:\Test\MaterialSkinDemo\MaterialSkinDemo\obj\Debug\MaterialSkinDemo.csproj.AssemblyReference.cache
+H:\Test\MaterialSkinDemo\MaterialSkinDemo\obj\Debug\MaterialSkinDemo.Properties.Resources.resources
+H:\Test\MaterialSkinDemo\MaterialSkinDemo\obj\Debug\MaterialSkinDemo.csproj.GenerateResource.cache
+H:\Test\MaterialSkinDemo\MaterialSkinDemo\obj\Debug\MaterialSkinDemo.csproj.CoreCompileInputs.cache
+H:\Test\MaterialSkinDemo\MaterialSkinDemo\obj\Debug\Material.F1BA5B5A.Up2Date
+H:\Test\MaterialSkinDemo\MaterialSkinDemo\obj\Debug\MaterialSkinDemo.exe
+H:\Test\MaterialSkinDemo\MaterialSkinDemo\obj\Debug\MaterialSkinDemo.pdb
+H:\Test\MaterialSkinDemo\MaterialSkinDemo\obj\Debug\MaterialSkinDemo.exe.config
+H:\Test\MaterialSkinDemo\MaterialSkinDemo\obj\Debug\MaterialSkinDemo.Form1.resources

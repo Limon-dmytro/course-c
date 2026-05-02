@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "H:\\Test\\Project10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE4DE59-FAD6-45EA-AC3C-A6A6E4D8A3C5}|Project10\\Project10.csproj|h:\\test\\project10\\project10\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{3CE4DE59-FAD6-45EA-AC3C-A6A6E4D8A3C5}|Project10\\Project10.csproj|solutionrelative:project10\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3CE4DE59-FAD6-45EA-AC3C-A6A6E4D8A3C5}|Project10\\Project10.csproj|h:\\test\\project10\\project10\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3CE4DE59-FAD6-45EA-AC3C-A6A6E4D8A3C5}|Project10\\Project10.csproj|solutionrelative:project10\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "H:\\Test\\Project10\\Project10\\Form1.cs",
+              "RelativeDocumentMoniker": "Project10\\Form1.cs",
+              "ToolTip": "H:\\Test\\Project10\\Project10\\Form1.cs",
+              "RelativeToolTip": "Project10\\Form1.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAwwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T13:13:59.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "H:\\Test\\Project10\\Project10\\Form1.cs",
+              "RelativeDocumentMoniker": "Project10\\Form1.cs",
+              "ToolTip": "H:\\Test\\Project10\\Project10\\Form1.cs [Design]",
+              "RelativeToolTip": "Project10\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T13:03:33.991Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

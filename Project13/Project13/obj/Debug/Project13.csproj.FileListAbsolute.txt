@@ -1,0 +1,11 @@
+H:\Test\Project13\Project13\bin\Debug\Project13.exe.config
+H:\Test\Project13\Project13\bin\Debug\Project13.exe
+H:\Test\Project13\Project13\bin\Debug\Project13.pdb
+H:\Test\Project13\Project13\obj\Debug\Project13.csproj.AssemblyReference.cache
+H:\Test\Project13\Project13\obj\Debug\Project13.Form1.resources
+H:\Test\Project13\Project13\obj\Debug\Project13.Properties.Resources.resources
+H:\Test\Project13\Project13\obj\Debug\Project13.csproj.GenerateResource.cache
+H:\Test\Project13\Project13\obj\Debug\Project13.csproj.CoreCompileInputs.cache
+H:\Test\Project13\Project13\obj\Debug\Project13.exe
+H:\Test\Project13\Project13\obj\Debug\Project13.pdb
+H:\Test\Project13\Project13\obj\Debug\Project13.exe.config

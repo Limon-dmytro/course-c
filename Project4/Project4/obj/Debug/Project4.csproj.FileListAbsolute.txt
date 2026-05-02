@@ -1,0 +1,8 @@
+H:\Test\Project4\Project4\bin\Debug\Project4.exe.config
+H:\Test\Project4\Project4\bin\Debug\Project4.exe
+H:\Test\Project4\Project4\bin\Debug\Project4.pdb
+H:\Test\Project4\Project4\obj\Debug\Project4.csproj.AssemblyReference.cache
+H:\Test\Project4\Project4\obj\Debug\Project4.csproj.CoreCompileInputs.cache
+H:\Test\Project4\Project4\obj\Debug\Project4.exe
+H:\Test\Project4\Project4\obj\Debug\Project4.pdb
+H:\Test\Project4\Project4\obj\Debug\Project4.exe.config

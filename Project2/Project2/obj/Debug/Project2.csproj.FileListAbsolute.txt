@@ -1,0 +1,10 @@
+H:\Test\Project2\Project2\bin\Debug\Project2.exe.config
+H:\Test\Project2\Project2\bin\Debug\Project2.exe
+H:\Test\Project2\Project2\bin\Debug\Project2.pdb
+H:\Test\Project2\Project2\obj\Debug\Project2.csproj.AssemblyReference.cache
+H:\Test\Project2\Project2\obj\Debug\Project2.Form1.resources
+H:\Test\Project2\Project2\obj\Debug\Project2.Properties.Resources.resources
+H:\Test\Project2\Project2\obj\Debug\Project2.csproj.GenerateResource.cache
+H:\Test\Project2\Project2\obj\Debug\Project2.csproj.CoreCompileInputs.cache
+H:\Test\Project2\Project2\obj\Debug\Project2.exe
+H:\Test\Project2\Project2\obj\Debug\Project2.pdb

@@ -1,0 +1,14 @@
+H:\Test\Project16\Project16\bin\Debug\Project16.exe.config
+H:\Test\Project16\Project16\bin\Debug\Project16.exe
+H:\Test\Project16\Project16\bin\Debug\Project16.pdb
+H:\Test\Project16\Project16\obj\Debug\Project16.csproj.AssemblyReference.cache
+H:\Test\Project16\Project16\obj\Debug\Project16.Form1.resources
+H:\Test\Project16\Project16\obj\Debug\Project16.Properties.Resources.resources
+H:\Test\Project16\Project16\obj\Debug\Project16.csproj.GenerateResource.cache
+H:\Test\Project16\Project16\obj\Debug\Project16.csproj.CoreCompileInputs.cache
+H:\Test\Project16\Project16\obj\Debug\Project16.exe
+H:\Test\Project16\Project16\obj\Debug\Project16.pdb
+H:\Test\Project16\Project16\obj\Debug\Project16.exe.config
+H:\Test\Project16\Project16\obj\Debug\Project16.Form2.resources
+H:\Test\Project16\Project16\obj\Debug\Project16.Form3.resources
+H:\Test\Project16\Project16\obj\Debug\Project16.Form4.resources

@@ -1,0 +1,11 @@
+H:\Test\Project10N\Project10N\bin\Debug\Project10N.exe.config
+H:\Test\Project10N\Project10N\bin\Debug\Project10N.exe
+H:\Test\Project10N\Project10N\bin\Debug\Project10N.pdb
+H:\Test\Project10N\Project10N\obj\Debug\Project10N.csproj.AssemblyReference.cache
+H:\Test\Project10N\Project10N\obj\Debug\Project10N.Form1.resources
+H:\Test\Project10N\Project10N\obj\Debug\Project10N.Properties.Resources.resources
+H:\Test\Project10N\Project10N\obj\Debug\Project10N.csproj.GenerateResource.cache
+H:\Test\Project10N\Project10N\obj\Debug\Project10N.csproj.CoreCompileInputs.cache
+H:\Test\Project10N\Project10N\obj\Debug\Project10N.exe
+H:\Test\Project10N\Project10N\obj\Debug\Project10N.pdb
+H:\Test\Project10N\Project10N\obj\Debug\Project10N.exe.config

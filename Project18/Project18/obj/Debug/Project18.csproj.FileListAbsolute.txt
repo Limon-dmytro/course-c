@@ -1,0 +1,11 @@
+H:\Test\Project18\Project18\bin\Debug\Project18.exe.config
+H:\Test\Project18\Project18\bin\Debug\Project18.exe
+H:\Test\Project18\Project18\bin\Debug\Project18.pdb
+H:\Test\Project18\Project18\obj\Debug\Project18.csproj.AssemblyReference.cache
+H:\Test\Project18\Project18\obj\Debug\Project18.Form1.resources
+H:\Test\Project18\Project18\obj\Debug\Project18.Properties.Resources.resources
+H:\Test\Project18\Project18\obj\Debug\Project18.csproj.GenerateResource.cache
+H:\Test\Project18\Project18\obj\Debug\Project18.csproj.CoreCompileInputs.cache
+H:\Test\Project18\Project18\obj\Debug\Project18.exe
+H:\Test\Project18\Project18\obj\Debug\Project18.pdb
+H:\Test\Project18\Project18\obj\Debug\Project18.exe.config
